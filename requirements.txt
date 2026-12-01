@@ -1,0 +1,7 @@
+# Unpinned. After a successful run on your machine, pin versions with `pip freeze`.
+langchain-core
+langchain-ollama
+langchain-chroma
+langchain-text-splitters
+chromadb
+streamlit

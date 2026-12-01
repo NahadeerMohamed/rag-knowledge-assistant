@@ -1,0 +1,34 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Vector databases
+chroma_db/
+chroma/
+*.sqlite
+*.sqlite3
+*.db
+
+# Private company data
+private_data/
+confidential/
+company_data/
+
+# Logs and caches
+*.log
+.cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+[
+  {"question": "How many days of annual leave do employees get?", "expected_source": "leave_policy.md"},
+  {"question": "Do I need a medical certificate for sick leave?", "expected_source": "leave_policy.md"},
+  {"question": "What is the daily meal limit when travelling for business?", "expected_source": "expense_policy.md"},
+  {"question": "How soon must I upload expense receipts?", "expected_source": "expense_policy.md"},
+  {"question": "How many days per week can I work remotely?", "expected_source": "remote_work.md"},
+  {"question": "What are the core hours for remote staff?", "expected_source": "remote_work.md"},
+  {"question": "What is the CEO's favourite colour?", "expected_source": null}
+]
